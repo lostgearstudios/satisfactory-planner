@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://reinder83.github.io/satisfactory-planner/"><b>Open the planner in your browser →</b></a>
+  <a href="https://lostgearstudios.com/satisfactory-planner/"><b>Open the planner in your browser →</b></a>
 </p>
 
 A production planner and progress notebook for **Satisfactory**. Tell it where you are in the game and what you want, and it calculates every phase up to the Space Elevator — then turns the plan into a build order you tick off as you go, with your progress kept per save.
@@ -32,7 +32,7 @@ The [user guide](docs/USER-GUIDE.md) covers every screen and exactly what the ca
 
 ## Use it in your browser
 
-**[reinder83.github.io/satisfactory-planner](https://reinder83.github.io/satisfactory-planner/)** — nothing to install, no account.
+**[lostgearstudios.com/satisfactory-planner](https://lostgearstudios.com/satisfactory-planner/)** — nothing to install, no account.
 
 1. Open the planner and answer the guided start's six questions.
 2. Check the **Review**: buildings, delivery time and power per phase.
@@ -53,7 +53,7 @@ Prefer your saves on your own server, synced between devices, or separate accoun
 ```yaml
 services:
   planner:
-    image: ghcr.io/reinder83/satisfactory-planner:latest
+    image: ghcr.io/lostgearstudios/satisfactory-planner:latest
     restart: unless-stopped
     ports:
       - '127.0.0.1:8080:8080' # use '8080:8080' to reach it from other devices

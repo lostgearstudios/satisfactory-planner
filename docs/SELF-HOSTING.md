@@ -1,10 +1,10 @@
 # Self-hosting with Docker
 
-Most people can simply use the [browser edition](https://reinder83.github.io/satisfactory-planner/). Run your own server when you want saves stored on a machine you control, shared between devices, or separate accounts for several people.
+Most people can simply use the [browser edition](https://lostgearstudios.com/satisfactory-planner/). Run your own server when you want saves stored on a machine you control, shared between devices, or separate accounts for several people.
 
 ## Install
 
-The image is **ghcr.io/reinder83/satisfactory-planner:latest**, available for AMD64 and ARM64. It is public, so pulling it needs no GitHub account. Clone this repository on your Docker host, enter the directory, then:
+The image is **ghcr.io/lostgearstudios/satisfactory-planner:latest**, available for AMD64 and ARM64. It is public, so pulling it needs no GitHub account. Until December 2026 it was `ghcr.io/reinder83/satisfactory-planner`, which gets no new releases: if your `compose.yaml` still names it, change it to the new name and pull again (your data volume is not affected). Clone this repository on your Docker host, enter the directory, then:
 
 ```sh
 docker compose pull
@@ -37,7 +37,7 @@ The image supports `PUID`, `PGID` (default 1000:1000), and `TZ`. Set them to the
 ```yaml
 services:
   planner:
-    image: ghcr.io/reinder83/satisfactory-planner:latest
+    image: ghcr.io/lostgearstudios/satisfactory-planner:latest
     restart: unless-stopped
     ports:
       - '8888:8080'
