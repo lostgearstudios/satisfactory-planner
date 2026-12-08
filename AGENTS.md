@@ -221,7 +221,7 @@ Use tests appropriate to the change. UI redesigns require real-browser inspectio
 
 ## Backlog and issues
 
-The backlog (bugs, feature requests, cleanup) lives in GitHub Issues on `reinder83/satisfactory-planner`, and nowhere else: no TODO files, notes in these guides, agent memory or task lists that could drift from it. The owner adds requests there too. Read it with `gh issue list -R reinder83/satisfactory-planner`.
+The backlog (bugs, feature requests, cleanup) lives in GitHub Issues on `lostgearstudios/satisfactory-planner`, and nowhere else: no TODO files, notes in these guides, agent memory or task lists that could drift from it. The owner adds requests there too. Read it with `gh issue list -R reinder83/satisfactory-planner`.
 
 - Every possible bug you find goes in as an issue straight away: one noticed in passing, one a helper or subagent reports, and one traced from the code but not reproduced. Don't fix it on the side or only mention it in your reply; link the new issue in your reply and carry on with the current task. A defect inside the change you are making may be fixed in that change; say so in the pull request, and still file an issue if it was already on `main` and the fix is out of scope.
 - A message that says "for the backlog", or a bare bug report with no request to fix it, means file an issue and stop. Offer to fix it; don't start.
@@ -230,10 +230,10 @@ The backlog (bugs, feature requests, cleanup) lives in GitHub Issues on `reinder
 
 ## Publishing
 
-- Source: `reinder83/satisfactory-planner`.
-- Public generated site repository: `reinder83/reinder83.github.io`.
-- Public URL: `https://reinder83.github.io/satisfactory-planner/`.
-- Docker image: `ghcr.io/reinder83/satisfactory-planner:latest` (AMD64 and ARM64).
+- Source: `lostgearstudios/satisfactory-planner`.
+- Public generated site repository: `lostgearstudios/lostgearstudios.github.io`.
+- Public URL: `https://lostgearstudios.com/satisfactory-planner/`.
+- Docker image: `ghcr.io/lostgearstudios/satisfactory-planner:latest` (AMD64 and ARM64).
 
 Pushes to source `main` run checks and publish both editions. The checks are parallel jobs (format and types, Node tests in two shards, Vitest UI tests in three, browser edition, Docker smoke tests, #1274) gathered by a final job named `test`, the check the ruleset requires: add any new job to its `needs:` (`tests/ci.test.ts` fails on a job that is neither in it nor after it), and keep the name `test`. The nightly workflow `nightly.yml` (every property case, see Development and verification) is not part of the gate. Pull requests run checks without deployment. The source workflow uses the repository-scoped `PAGES_DEPLOY_KEY` secret to push only built website files to the public site repository; its own Pages workflow deploys them. Do not replace this with a broad personal token. No live data, the frozen migration data in `migrations/`, account records or workspace files belong in the public build.
 
